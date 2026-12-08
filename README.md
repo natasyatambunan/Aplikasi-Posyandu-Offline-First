@@ -1,4 +1,4 @@
-<div align="center">
+<img src="banner_posyandu.png" alt="PosyanduCare" width="100%">
 
 # 🩺 PosyanduCare — Aplikasi Posyandu Offline-First
 
